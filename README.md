@@ -1,7 +1,7 @@
 <h1 align="left">Ivan Severinov</h1>
 
 <p align="left">
-  <b>AI engineer in private markets &amp; startups.</b> I build AI for investment teams and for portfolio and business operations: research tools that help teams decide faster, and agent systems that take on difficult workflows end to end, including growth.
+  <b>AI engineer in finance &amp; startups.</b> I build AI for investment teams and for portfolio and business operations: research tools that help teams decide faster, and agent systems that take on difficult workflows end to end, including growth.
 </p>
 
 <p align="left">
